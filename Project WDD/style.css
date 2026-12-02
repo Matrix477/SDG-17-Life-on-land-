@@ -57,7 +57,7 @@ img {
     min-height: 150px;
 }
 
-button {
+.quiz-button {
 	background-color: #198754;
 	color: white;
 	border: none;
@@ -67,6 +67,6 @@ button {
 	cursor: pointer;
 }
 
-button:hover {
+.quiz-button:hover {
 	background-color: #146c43;
 }
