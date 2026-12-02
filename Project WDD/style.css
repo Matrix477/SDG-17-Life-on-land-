@@ -1,23 +1,4 @@
 /* Navigation styling */
-nav {
-    display: flex;
-
-    /* Creates space between navigation links */
-    gap: 15px;
-}
-
-/* Styles each individual navigation link */
-nav a {
-    display: block;
-    border: 2px solid black;
-    padding: 15px;
-    width: 100px;
-    text-align: center;
-    text-decoration: none;
-    color: black;
-}
-
-
 
 
 
@@ -47,11 +28,8 @@ section {
 .intro {
     min-height: 300px;
 }
-@media (max-width: 600px) {
-    main {
-        grid-template-columns: 1fr;
-    }
-}
+
+
 footer {
 	background-color: green;
 	color: white;
@@ -61,7 +39,7 @@ footer {
 	border-radius:10px;
 }
 img {
-    width: 250px;
+    width: 100%;
     height: auto;
 }
 
