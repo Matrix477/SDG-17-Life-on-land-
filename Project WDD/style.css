@@ -26,7 +26,7 @@ section {
 /* Introduction section */
 
 .intro {
-    min-height: 300px;
+    min-height: auto;
 }
 
 
