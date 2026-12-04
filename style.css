@@ -68,4 +68,66 @@ img {
 .quiz-button:hover {
 	background-color: #146c43;
 }
+/*to improve the experience for mobile users i had to make the buttons more accesible,
+/* Make buttons easier to use */
+button {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Show a clear outline when using the keyboard */
+button:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+/* Change button appearance when hovering */
+button:hover {
+    opacity: 0.85;
+}
+
+/* Improve buttons on mobile */
+@media (max-width: 768px) {
+    button {
+        width: 100%;
+        min-height: 48px;
+        margin: 8px 0;
+    }
+}
+
+/* Make buttons easier to use */
+button {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Show a clear outline when using the keyboard */
+button:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+/* Change button appearance when hovering */
+button:hover {
+    opacity: 0.85;
+}
+
+/* Improve buttons on mobile */
+@media (max-width: 768px) {
+    button {
+        width: 100%;
+        min-height: 48px;
+        margin: 8px 0;
+    }
+}
 
