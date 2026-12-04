@@ -1,7 +1,4 @@
-/* Navigation styling */
-
-
-
+/*Adebambo Rowaiye*/
 /* Main website layout */
 
 main {
@@ -29,7 +26,8 @@ section {
     min-height: auto;
 }
 
-
+/* Sets the background colour of the website */
+/* Adds spacing around the different sections */
 footer {
 	background-color: green;
 	color: white;

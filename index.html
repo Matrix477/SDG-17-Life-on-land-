@@ -2,9 +2,10 @@
 <html lang="en">
 
 <head>
+<!-- This is the header section of the website -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="author" content="Gabriel Gorceac">
+	<meta name="author" content="Gabriel Gorceac","Adebambo Rowaiye">
 	
     <title>Life on Land</title>
 
@@ -15,7 +16,7 @@
 </head>
 
 <body>
-
+<!-- Navigation bar allows users to move between the different pages -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-success">
     <div class="container">
 
@@ -53,7 +54,7 @@
 </nav>
 
 <main class="container">
-
+<!-- Main section contains information about SDG 15: Life on Land -->
 	<div class="row">
 
 		<section class="intro col-md-6">
@@ -69,6 +70,7 @@
 	
 	<div class="row">
 		<section class="text-box col-md-6">
+		<!-- This section explains the importance of protecting trees and forests -->
 <h1>Why do forests matter?</h1>
 <p>Forests are important because they regulate the earths climate,protect biodiversity, supply clean water,support human livelihooods and wellbeing.Forests cover about one third of the earths land and they are essential support system for nature and humans</p>
 	
@@ -88,8 +90,7 @@
 
 		<section class="text-box col-12">
 
-	<h2>Test your knowledge</h2>
-
+	<h2>Test your knowledge</h2><!--This function checks whether the selected answer is correct-->
 	<p>What do trees absorb?</p>
 
 <button class="quiz-button" onclick="checkAnswer('wrong', 'result1')">Oxygen</button>
@@ -100,7 +101,7 @@
 
 <p>What do trees release?</p>
 
-<button class="quiz-button" onclick="checkAnswer('correct', 'result2')">Oxygen</button>
+<button class="quiz-button" onclick="checkAnswer('correct', 'result2')">Oxygen</button><!--This function checks whether the selected answer is correct-->
 <button class="quiz-button" onclick="checkAnswer('wrong', 'result2')">Carbon dioxide</button>
 
 <p id="result2"></p>
@@ -118,13 +119,14 @@ Cutting down large areas of trees
 <p id="result3"></p>
 
 <script>
+<!--This quiz uses JavaScript to check the user's answers -->
 function checkAnswer(answer, resultId) {
     if (answer == "correct") {
         document.getElementById(resultId).textContent = "Correct!";
     } else {
         document.getElementById(resultId).textContent = "Try again!";
     }
-}
+}<!--Finds the result area on the webpage and updates its text-->
 </script>
 		</section>
 
@@ -133,6 +135,7 @@ function checkAnswer(answer, resultId) {
 
 	</main>
 <footer>
+<!-- Footer contains additional information about the website -->
 	<div class="container">
 		<h3>Help protect Life on land</h3>
 		<p>Small actions can lead to big changes</p>
