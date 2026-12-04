@@ -1,0 +1,73 @@
+/* Navigation styling */
+
+
+
+/* Main website layout */
+
+main {
+
+    
+
+    margin-top: 30px;
+}
+
+
+/* General section styling */
+
+section {
+
+    /* Adds a black border around each section */
+    padding: 20px;
+    min-height: 150px;
+	margin-bottom: 15px;
+}
+
+
+/* Introduction section */
+
+.intro {
+    min-height: auto;
+}
+
+
+footer {
+	background-color: green;
+	color: white;
+	text-align: center;
+	padding:25px;
+	margin-top:30px;
+	border-radius:10px;
+}
+img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* Image sections */
+
+.image-box {
+    min-height: 150px;
+}
+
+
+/* Text sections */
+
+.text-box {
+    min-height: 150px;
+}
+
+.quiz-button {
+	background-color: #198754;
+	color: white;
+	border: none;
+	padding: 10px 15px;
+	margin: 5px;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.quiz-button:hover {
+	background-color: #146c43;
+}
+
