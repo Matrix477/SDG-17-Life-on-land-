@@ -1,75 +1,65 @@
 /*Adebambo Rowaiye*/
 /* Main website layout */
 
+
 main {
-
-    
-
     margin-top: 30px;
 }
 
-
 /* General section styling */
-
 section {
-
-    /* Adds a black border around each section */
     padding: 20px;
     min-height: 150px;
-	margin-bottom: 15px;
+    margin-bottom: 15px;
 }
 
-
 /* Introduction section */
-
 .intro {
     min-height: auto;
 }
 
-/* Sets the background colour of the website */
-/* Adds spacing around the different sections */
+/* Footer styling */
 footer {
-	background-color: green;
-	color: white;
-	text-align: center;
-	padding:25px;
-	margin-top:30px;
-	border-radius:10px;
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
 }
+
+/* Responsive images */
 img {
     width: 100%;
     height: auto;
 }
 
-
 /* Image sections */
-
 .image-box {
     min-height: 150px;
 }
 
-
 /* Text sections */
-
 .text-box {
     min-height: 150px;
 }
 
+/* Quiz buttons */
 .quiz-button {
-	background-color: #198754;
-	color: white;
-	border: none;
-	padding: 10px 15px;
-	margin: 5px;
-	border-radius: 5px;
-	cursor: pointer;
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 .quiz-button:hover {
-	background-color: #146c43;
+    background-color: #146c43;
 }
-/*to improve the experience for mobile users i had to make the buttons more accesible,
-/* Make buttons easier to use */
+
+/* Accessible buttons */
 button {
     min-height: 44px;
     min-width: 44px;
@@ -80,18 +70,18 @@ button {
     margin: 5px;
 }
 
-/* Show a clear outline when using the keyboard */
+/* Keyboard accessibility */
 button:focus-visible {
     outline: 3px solid #ffbf47;
     outline-offset: 3px;
 }
 
-/* Change button appearance when hovering */
+/* Button hover */
 button:hover {
     opacity: 0.85;
 }
 
-/* Improve buttons on mobile */
+/* Mobile improvements */
 @media (max-width: 768px) {
     button {
         width: 100%;
@@ -100,34 +90,4 @@ button:hover {
     }
 }
 
-/* Make buttons easier to use */
-button {
-    min-height: 44px;
-    min-width: 44px;
-    padding: 12px 20px;
-    font-size: 16px;
-    border-radius: 6px;
-    cursor: pointer;
-    margin: 5px;
-}
-
-/* Show a clear outline when using the keyboard */
-button:focus-visible {
-    outline: 3px solid #ffbf47;
-    outline-offset: 3px;
-}
-
-/* Change button appearance when hovering */
-button:hover {
-    opacity: 0.85;
-}
-
-/* Improve buttons on mobile */
-@media (max-width: 768px) {
-    button {
-        width: 100%;
-        min-height: 48px;
-        margin: 8px 0;
-    }
-}
 
